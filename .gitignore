@@ -1,13 +1,17 @@
-# Vivado generated directories
-*.cache/
-*.hw/
-*.ip_user_files/
-*.runs/
-*.sim/
-*.srcs/
-.Xil/
+@"
+# Bỏ qua toàn bộ thư mục con của Vivado
+*.cache/*
+*.hw/*
+*.ip_user_files/*
+*.runs/*
+*.sim/*
+.Xil/*
 
-# Vivado generated files
+# Với thư mục *.srcs, chặn file bên trong nhưng vẫn cho phép Git duyệt vào thư mục con
+*.srcs/**
+!*.srcs/**/
+
+# Bỏ qua các file sinh tự động của Vivado
 *.jou
 *.log
 *.str
@@ -18,7 +22,7 @@
 *.dcp
 *.wdb
 
-# Keep important files even if inside ignored folders
+# Giữ lại toàn bộ mã nguồn, testbench, constraints, IP, dữ liệu và script Tcl
 !*.v
 !*.sv
 !*.vhd
@@ -27,3 +31,4 @@
 !*.mem
 !*.coe
 !*.tcl
+"@ | Out-File -FilePath .gitignore -Encoding utf8
