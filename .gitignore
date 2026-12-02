@@ -1,0 +1,29 @@
+# Vivado generated directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+.Xil/
+
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.xpr
+*.bit
+*.bin
+*.ltx
+*.dcp
+*.wdb
+
+# Keep important files even if inside ignored folders
+!*.v
+!*.sv
+!*.vhd
+!*.xdc
+!*.xci
+!*.mem
+!*.coe
+!*.tcl
